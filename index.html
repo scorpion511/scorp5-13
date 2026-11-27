@@ -111,7 +111,7 @@
       return;
     }
     clearInterval(matrixTimer);
-    sessionStorage.setItem("scorp_auth", String(PASS_HASH));
+    localStorage.setItem("scorp_auth", String(PASS_HASH));
     ov.parentNode.removeChild(ov);
   }
 
