@@ -25,7 +25,9 @@
 <body>
 <script>
 (function () {
-  var PASS_HASH = 2138144283;
+   var PASS_HASH = 2138144283;
+  if (!navigator.onLine) return;
+
   if (sessionStorage.getItem("scorp_auth") === String(PASS_HASH)) return;
 
   function hashCode(s) {
