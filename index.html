@@ -27,7 +27,7 @@
 (function () {
    var PASS_HASH = 2138144283;
   
-  if (sessionStorage.getItem("scorp_auth") === String(PASS_HASH)) return;
+  if (localStorage.getItem("scorp_auth") === String(PASS_HASH)) return;
 
   function hashCode(s) {
     var h = 0;
